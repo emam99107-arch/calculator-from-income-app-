@@ -1,0 +1,6 @@
+{
+  "name": "Calculator 2026",
+  "description": "A modern, advanced Material 3 calculator designed for 2026 with equation solver, history tape, unit converter, and scientific functions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
